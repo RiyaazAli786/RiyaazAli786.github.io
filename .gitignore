@@ -1,0 +1,6 @@
+# Local preview server only (not needed for GitHub Pages)
+serve.py
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
