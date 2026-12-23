@@ -20,6 +20,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Architecture Blueprints
   const archData = {
+    codeagent: {
+      nodes: [
+        { step: '01 / VISION & MEMORY', title: 'Input + Triple Memory', desc: 'Text or image (qwen2.5vl) recalls episodic & procedural memory.' },
+        { step: '02 / RETRIEVAL', title: 'Hybrid RRF + FTS5', desc: 'Combines SQLite FTS5 BM25 + exact code grep across 34,704 chunks.' },
+        { step: '03 / AGENTS', title: 'ReAct + Sub-Agents', desc: 'Parallel SpecialistSubAgents & isolated Python sandbox verification.' },
+        { step: '04 / VERIFY', title: 'CRAG + Critic Score', desc: 'Query rewrite if insufficient; Critic assigns grounding score (0–1).' }
+      ],
+      caption: '<strong>CodeAgent:</strong> 47 PDFs (13,382 pages) &bull; SSE Browser UI &bull; HITL Approval &bull; OpenAI <code>/v1</code> API &bull; MCP Server &bull; Docker.'
+    },
     videoraiq: {
       nodes: [
         { step: '01 / INGEST', title: 'RTSP Camera Streams', desc: 'Dedicated Windows Service captures live IP camera feeds.' },
@@ -78,7 +87,7 @@ document.addEventListener('DOMContentLoaded', () => {
       renderArch(btn.dataset.arch);
     });
   });
-  renderArch('videoraiq');
+  renderArch('codeagent');
 
   // Project Filter
   const filterBtns = document.querySelectorAll('.filter-btn');
@@ -97,6 +106,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Project Details Modal
   const projectData = {
+    codeagent: {
+      date: '2026',
+      badge: 'Agentic AI & CRAG',
+      title: 'CodeAgent',
+      subtitle: 'Autonomous Multi-Agent AI & Corrective RAG Coding Assistant',
+      bullets: [
+        'Engineered an end-to-end Multi-Agent AI assistant grounded in 47 GoalKicker programming PDFs (13,382 pages / 34,704 indexed chunks) using PyMuPDF and SQLite FTS5 with Reciprocal Rank Fusion (RRF).',
+        'Built parallel SpecialistSubAgent delegation (ThreadPoolExecutor), a ReAct tool-use loop with an isolated Python subprocess sandbox, Corrective RAG (CRAG) evidence grading/query rewriting, and a Critic verifier scoring grounding (0.00–1.00).',
+        'Implemented Multimodal Vision solving (qwen2.5vl:3b / Gemini), Triple Memory (working, episodic, procedural skill learning), HITL plan approval, real-time SSE Browser UI, OpenAI-compatible /v1 API, stdio MCP Server, and Docker deployment.'
+      ],
+      tags: ['Python', 'SQLite FTS5', 'Hybrid RRF', 'CRAG', 'ReAct', 'MCP Server', 'SSE', 'Ollama / Gemini / OpenAI', 'Docker']
+    },
     altravera: {
       date: 'Sep 2025 – Oct 2025',
       badge: 'RDP & Installer',
