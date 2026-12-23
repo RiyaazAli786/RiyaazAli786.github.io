@@ -10,20 +10,16 @@
   <meta property="og:title" content="Rahmatullah Ansari — Senior Software Developer &amp; AI Systems" />
   <meta property="og:description" content="4.3+ years architecting high-throughput .NET, WPF, ASP.NET Core, and real-time AI/RTSP systems." />
   <meta property="og:image" content="https://riyaazali786.github.io/assets/profile.jpg" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-family='monospace' font-weight='700' font-size='26'%3ERA%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b0a' stroke='%2310b981' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2334d399' font-family='monospace' font-weight='700' font-size='26'%3ERA%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body>
-  <!-- Subtle Aurora Backdrop -->
-  <div class="aurora-bg" aria-hidden="true">
-    <div class="aurora-blob blob-1"></div>
-    <div class="aurora-blob blob-2"></div>
-    <div class="aurora-blob blob-3"></div>
-  </div>
-  <div class="grid-overlay" aria-hidden="true"></div>
+  <!-- Subtle Obsidian Emerald Backdrop -->
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
 
   <!-- Navbar -->
   <header class="navbar" id="navbar">
@@ -42,7 +38,7 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="assets/RahmatullahCvUpdated.pdf" download="Rahmatullah_Ansari_CV.pdf" class="btn btn-sm btn-glass">
+        <a href="assets/RahmatullahCvUpdated.pdf" download="Rahmatullah_Ansari_CV.pdf" class="btn btn-sm btn-outline">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           Resume
         </a>
@@ -65,20 +61,20 @@
           </div>
 
           <h1 class="hero-title">
-            Building <span class="title-highlight">Scalable .NET</span>,<br />
-            WPF &amp; AI Systems.
+            High-Throughput <span class="accent-text">.NET, WPF</span><br />
+            &amp; AI Automation Systems.
           </h1>
 
           <p class="hero-desc">
-            I'm <strong>Rahmatullah Ansari</strong> &mdash; a Senior Software Developer based in Bhilai, India. I architect high-throughput desktop apps, distributed Windows Services, ASP.NET Core APIs, and real-time RTSP/LLM automation platforms.
+            I'm <strong>Rahmatullah Ansari</strong>, a Senior Software Developer in Bhilai, India. I architect resilient desktop applications, distributed Windows Services, ASP.NET Core Web APIs, and real-time RTSP/LLM pipelines.
           </p>
 
           <div class="hero-cta">
             <a href="#projects" class="btn btn-primary">
-              Explore My Work
+              Explore Featured Work
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
-            <a href="assets/RahmatullahCvUpdated.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+            <a href="assets/RahmatullahCvUpdated.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
               View Resume PDF
             </a>
@@ -103,11 +99,11 @@
         </div>
 
         <div class="hero-right fade-in" style="--delay: 0.12s">
-          <div class="portrait-bento">
+          <div class="portrait-card">
             <div class="portrait-wrap">
               <img src="assets/profile.jpg" alt="Rahmatullah Ansari" />
               <div class="portrait-gradient"></div>
-              <div class="portrait-overlay-info">
+              <div class="portrait-overlay">
                 <strong>Rahmatullah Ansari</strong>
                 <span>Senior Software Developer &bull; Globussoft Technology</span>
               </div>
@@ -123,7 +119,7 @@
               </div>
               <div class="p-stat">
                 <span class="p-val">50%</span>
-                <span class="p-lbl">Smaller Installer</span>
+                <span class="p-lbl">Smaller Setup</span>
               </div>
             </div>
           </div>
@@ -131,7 +127,7 @@
       </div>
     </section>
 
-    <!-- Bento Overview & Impact -->
+    <!-- Overview & Metrics -->
     <section id="about" class="section">
       <div class="container">
         <div class="section-head reveal">
@@ -140,23 +136,23 @@
         </div>
 
         <div class="bento-grid">
-          <div class="surface-card bento-summary reveal">
+          <div class="card bento-summary reveal">
             <h3>Senior .NET, WPF &amp; AI Systems Architect</h3>
             <p>
-              With <strong>4.3 years of hands-on experience</strong>, I specialize in designing high-performance desktop applications, distributed Windows Services, and resilient backend APIs using <strong>C#, .NET Core, WPF (MVVM/Prism), ASP.NET Core, and Python</strong>.
+              With <strong>4.3 years of experience</strong>, I specialize in designing high-performance desktop applications, distributed Windows Services, and resilient backend APIs using <strong>C#, .NET Core, WPF (MVVM/Prism), ASP.NET Core, and Python</strong>.
             </p>
             <p>
               I modernize legacy .NET 4.6 platforms into modular .NET 4.8.1/.NET Core systems, engineer real-time <strong>RTSP + FFmpeg + WebSocket</strong> video surveillance pipelines, and integrate <strong>OpenAI/LLM APIs</strong> for intelligent automation. Promoted to Senior Software Developer for technical leadership and mentoring junior engineers.
             </p>
           </div>
 
-          <div class="surface-card bento-metrics reveal">
+          <div class="card bento-metrics reveal">
             <div class="metric-row">
               <div class="metric-info">
                 <span>Application Throughput</span>
-                <strong>+40%</strong>
+                <strong>40% Higher</strong>
               </div>
-              <div class="metric-bar"><span style="width: 85%"></span></div>
+              <div class="metric-bar"><span style="width: 86%"></span></div>
             </div>
             <div class="metric-row">
               <div class="metric-info">
@@ -167,15 +163,15 @@
             </div>
             <div class="metric-row">
               <div class="metric-info">
-                <span>Installer Footprint Reduction</span>
+                <span>Installer Footprint</span>
                 <strong>50% Smaller</strong>
               </div>
               <div class="metric-bar"><span style="width: 92%"></span></div>
             </div>
             <div class="metric-row">
               <div class="metric-info">
-                <span>System Stability Boost</span>
-                <strong>+25%</strong>
+                <span>System Stability</span>
+                <strong>25% Boost</strong>
               </div>
               <div class="metric-bar"><span style="width: 72%"></span></div>
             </div>
@@ -184,7 +180,7 @@
       </div>
     </section>
 
-    <!-- Interactive Architecture Showcase -->
+    <!-- Architecture Blueprints -->
     <section id="architecture" class="section">
       <div class="container">
         <div class="section-head-row reveal">
@@ -199,7 +195,7 @@
           </div>
         </div>
 
-        <div class="surface-card arch-box reveal">
+        <div class="card arch-box reveal">
           <div class="arch-flow" id="arch-flow"></div>
           <div class="arch-caption" id="arch-caption"></div>
         </div>
@@ -223,8 +219,7 @@
         </div>
 
         <div class="projects-grid">
-          <article class="surface-card project-card reveal" data-category="desktop cloud" data-project="altravera">
-            <div class="project-accent accent-blue"></div>
+          <article class="card project-card reveal" data-category="desktop cloud" data-project="altravera">
             <div class="project-top">
               <span class="p-date">Sep 2025 – Oct 2025</span>
               <span class="p-tag">RDP &amp; Installer</span>
@@ -236,12 +231,11 @@
             </p>
             <div class="project-foot">
               <div class="p-stack"><span>C#</span><span>.NET Core</span><span>WPF</span><span>AWS S3</span></div>
-              <span class="p-action">View details &rarr;</span>
+              <span class="p-action">Case study &rarr;</span>
             </div>
           </article>
 
-          <article class="surface-card project-card reveal" data-category="desktop cloud ai" data-project="socialx">
-            <div class="project-accent accent-indigo"></div>
+          <article class="card project-card reveal" data-category="desktop cloud ai" data-project="socialx">
             <div class="project-top">
               <span class="p-date">Jun 2025 – Sep 2025</span>
               <span class="p-tag">Automation Platform</span>
@@ -253,15 +247,14 @@
             </p>
             <div class="project-foot">
               <div class="p-stack"><span>C#</span><span>WPF</span><span>Prism</span><span>SQLite</span></div>
-              <span class="p-action">View details &rarr;</span>
+              <span class="p-action">Case study &rarr;</span>
             </div>
           </article>
 
-          <article class="surface-card project-card reveal" data-category="ai desktop" data-project="videoraiq">
-            <div class="project-accent accent-emerald"></div>
+          <article class="card project-card reveal" data-category="ai desktop" data-project="videoraiq">
             <div class="project-top">
               <span class="p-date">Apr 2025 – May 2025</span>
-              <span class="p-tag tag-emerald">AI &amp; Vision</span>
+              <span class="p-tag tag-highlight">AI &amp; Vision</span>
             </div>
             <h3>VideoraIQ</h3>
             <p class="p-sub">AI-Powered Real-Time Video Surveillance</p>
@@ -270,12 +263,11 @@
             </p>
             <div class="project-foot">
               <div class="p-stack"><span>C#</span><span>RTSP</span><span>FFmpeg</span><span>React.js</span></div>
-              <span class="p-action">View details &rarr;</span>
+              <span class="p-action">Case study &rarr;</span>
             </div>
           </article>
 
-          <article class="surface-card project-card reveal" data-category="desktop" data-project="socinator">
-            <div class="project-accent accent-blue"></div>
+          <article class="card project-card reveal" data-category="desktop" data-project="socinator">
             <div class="project-top">
               <span class="p-date">Dec 2024 – Mar 2025</span>
               <span class="p-tag">Enterprise Suite</span>
@@ -283,16 +275,15 @@
             <h3>Socinator</h3>
             <p class="p-sub">Enterprise Multi-Account Social Automation Suite</p>
             <p class="p-desc">
-              Re-architected the desktop core using modular WPF/Prism MVVM and upgraded .NET Framework 4.6 to 4.8.1 (+25% stability), with resilient HTTP pipelines and indexed SQLite schemas.
+              Re-architected the desktop core using modular WPF/Prism MVVM and upgraded .NET Framework 4.6 to 4.8.1 (25% stability boost), with resilient HTTP pipelines and indexed SQLite schemas.
             </p>
             <div class="project-foot">
               <div class="p-stack"><span>C#</span><span>.NET 4.8.1</span><span>WPF</span><span>Prism</span></div>
-              <span class="p-action">View details &rarr;</span>
+              <span class="p-action">Case study &rarr;</span>
             </div>
           </article>
 
-          <article class="surface-card project-card reveal" data-category="desktop cloud" data-project="powerbrowser">
-            <div class="project-accent accent-indigo"></div>
+          <article class="card project-card reveal" data-category="desktop cloud" data-project="powerbrowser">
             <div class="project-top">
               <span class="p-date">Jan 2024 – Feb 2024</span>
               <span class="p-tag">Deployment Suite</span>
@@ -304,12 +295,11 @@
             </p>
             <div class="project-foot">
               <div class="p-stack"><span>C#</span><span>.NET Core</span><span>WPF</span><span>AWS S3</span></div>
-              <span class="p-action">View details &rarr;</span>
+              <span class="p-action">Case study &rarr;</span>
             </div>
           </article>
 
-          <article class="surface-card project-card reveal" data-category="desktop" data-project="kamh">
-            <div class="project-accent accent-emerald"></div>
+          <article class="card project-card reveal" data-category="desktop" data-project="kamh">
             <div class="project-top">
               <span class="p-date">Sep 2023 – Nov 2023</span>
               <span class="p-tag">Analytics Engine</span>
@@ -321,7 +311,7 @@
             </p>
             <div class="project-foot">
               <div class="p-stack"><span>C#</span><span>.NET</span><span>SQL Server</span><span>REST APIs</span></div>
-              <span class="p-action">View details &rarr;</span>
+              <span class="p-action">Case study &rarr;</span>
             </div>
           </article>
         </div>
@@ -336,7 +326,7 @@
           <h2>Career Timeline</h2>
         </div>
 
-        <div class="surface-card exp-card reveal">
+        <div class="card exp-card reveal">
           <div class="exp-top">
             <div>
               <h3>Senior Software Developer</h3>
@@ -357,7 +347,7 @@
           </ul>
         </div>
 
-        <div class="surface-card edu-card reveal">
+        <div class="card edu-card reveal">
           <div class="edu-left">
             <div class="edu-icon">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
@@ -381,28 +371,28 @@
         </div>
 
         <div class="skills-grid">
-          <div class="surface-card skill-card reveal">
+          <div class="card skill-card reveal">
             <h3>Languages &amp; Frameworks</h3>
             <div class="skill-tags">
               <span>C#</span><span>.NET Core</span><span>.NET Framework (4.6, 4.8.1)</span><span>ASP.NET Core</span><span>ASP.NET Core Web API</span><span>WPF</span><span>XAML</span><span>Prism</span><span>MVVM</span><span>EF Core</span><span>LINQ</span><span>Windows Services</span><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>React.js</span><span>Node.js</span>
             </div>
           </div>
 
-          <div class="surface-card skill-card reveal">
+          <div class="card skill-card reveal">
             <h3>AI &amp; Real-Time Media</h3>
             <div class="skill-tags">
               <span>LLM Integration</span><span>OpenAI APIs</span><span>Prompt Engineering</span><span>Structured JSON Outputs</span><span>Python Automation</span><span>RTSP Video Streaming</span><span>FFmpeg Transcoding</span><span>Computer Vision Pipelines</span>
             </div>
           </div>
 
-          <div class="surface-card skill-card reveal">
+          <div class="card skill-card reveal">
             <h3>Backend, APIs &amp; Automation</h3>
             <div class="skill-tags">
               <span>RESTful APIs</span><span>WebSockets</span><span>Microservices</span><span>Multi-threading</span><span>Async Programming</span><span>Task Scheduling</span><span>Multi-Login Browser Automation</span><span>HTTP Pipelines</span><span>Win32 &amp; Registry APIs</span>
             </div>
           </div>
 
-          <div class="surface-card skill-card reveal">
+          <div class="card skill-card reveal">
             <h3>Databases, Cloud &amp; Tools</h3>
             <div class="skill-tags">
               <span>SQL Server</span><span>PostgreSQL</span><span>SQLite</span><span>MongoDB</span><span>Redis</span><span>AWS S3</span><span>Visual Studio</span><span>VS Code</span><span>Android Studio</span><span>Postman</span><span>Fiddler</span><span>FFmpeg</span><span>Git / GitHub / Bitbucket / GitLab</span><span>PuTTY / WinSCP</span>
@@ -421,7 +411,7 @@
         </div>
 
         <div class="contact-grid">
-          <div class="surface-card contact-card reveal">
+          <div class="card contact-card reveal">
             <h3>Direct Channels</h3>
             <p class="contact-desc">
               Available for Senior Software Developer, .NET/WPF Architect, and AI Systems roles. Reach out directly:
@@ -463,13 +453,13 @@
             </div>
 
             <div class="social-btns">
-              <a href="https://wa.me/919752078964" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-glass">Chat on WhatsApp</a>
-              <a href="https://www.linkedin.com/in/rahmatullahansari" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-glass">LinkedIn Profile</a>
-              <a href="https://github.com/RiyaazAli786" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-glass">GitHub Profile</a>
+              <a href="https://wa.me/919752078964" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">Chat on WhatsApp</a>
+              <a href="https://www.linkedin.com/in/rahmatullahansari" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">LinkedIn Profile</a>
+              <a href="https://github.com/RiyaazAli786" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub Profile</a>
             </div>
           </div>
 
-          <form class="surface-card contact-form reveal" id="contact-form">
+          <form class="card contact-form reveal" id="contact-form">
             <h3>Send a Message</h3>
             <div class="field">
               <label for="sender-name">Your Name</label>
@@ -497,9 +487,9 @@
     </div>
   </footer>
 
-  <!-- Project Modal -->
+  <!-- Case Study Modal -->
   <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
-    <div class="surface-card modal-dialog">
+    <div class="card modal-dialog">
       <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
       <div class="project-top">
         <span class="p-date" id="modal-date"></span>
@@ -514,6 +504,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite">Copied!</div>
 
-  <script src="script.js?v=8"></script>
+  <script src="script.js?v=9"></script>
 </body>
 </html>
